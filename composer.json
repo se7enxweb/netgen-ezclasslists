@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/netgen-ezclasslists",
     "description": "Lists by class for Exponential: an administration tab that lists objects by content class, filtered by subtree, dates and owner, and lets you quickly edit or delete them.",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "keywords": [
         "exponential",
         "exponential-legacy",
@@ -38,12 +38,13 @@
     ],
     "require": {
         "php": ">=7.4",
-        "se7enxweb/exponential-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "replace": {
         "netgen/ezclasslists": "self.version"
     },
     "extra": {
+        "exponential-extension-name": "ezclasslists",
         "ezpublish-legacy-extension-name": "ezclasslists",
         "installer-name": "ezclasslists",
         "branch-alias": {
