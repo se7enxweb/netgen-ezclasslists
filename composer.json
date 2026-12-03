@@ -44,6 +44,7 @@
         "netgen/ezclasslists": "self.version"
     },
     "extra": {
+        "exponential": { "status": "deprecated", "replaced-by": "-" },
         "exponential-extension-name": "ezclasslists",
         "ezpublish-legacy-extension-name": "ezclasslists",
         "installer-name": "ezclasslists",

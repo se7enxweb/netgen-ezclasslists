@@ -250,3 +250,5 @@ subtree count in 2019. 7x maintains this fork for Exponential as `se7enxweb/netg
 
 - Copyright (C) 1999 - 2011 Damien Pobel
 - Copyright (C) 1998 - 2026 7x
+
+**Official status:** Officially Deprecated for Exponential 6 (replaced by -).
